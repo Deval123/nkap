@@ -55,7 +55,7 @@
     -->
     <!-- CVE-2026-65637 (9.8, an incomplete fix for CVE-2026-32990, affects 10.1.53 - 10.1.57):
          fixed in 10.1.58. CVE-2026-68763 (7.5, HTTP/2) is fixed there too. -->
-    <tomcat.version>10.1.61</tomcat.version>
+    <tomcat.version>10.1.62</tomcat.version>
     <!-- CVE-2026-54291 (channelBinding=require silently downgraded, affects 42.7.4 - 42.7.11):
          fixed in 42.7.12. -->
     <postgresql.version>42.7.14</postgresql.version>
